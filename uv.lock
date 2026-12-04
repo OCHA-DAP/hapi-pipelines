@@ -530,7 +530,7 @@ requires-dist = [
     { name = "hapi-schema", specifier = ">=0.9.19" },
     { name = "hdx-python-api", specifier = ">=6.8.0" },
     { name = "hdx-python-country", specifier = ">=4.3.1" },
-    { name = "hdx-python-database", extras = ["postgresql"], specifier = ">=1.4.1" },
+    { name = "hdx-python-database", extras = ["postgresql"], specifier = ">=1.4.2" },
     { name = "hdx-python-pipelineutils", specifier = ">=0.0.8" },
     { name = "hdx-python-utilities", specifier = ">=4.2.7" },
     { name = "sqlalchemy" },
@@ -592,14 +592,14 @@ wheels = [
 
 [[package]]
 name = "hdx-python-database"
-version = "1.4.1"
+version = "1.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "sqlalchemy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/82/01/f34bf512e678791ed902255810e18e0666105eaa3edc1cc0e6dc35bcee67/hdx_python_database-1.4.1.tar.gz", hash = "sha256:a498785de1cc1a3a23a32ca51e10922a4d65a93545a04ea051deb597936d19a8", size = 115219, upload-time = "2026-10-28T23:28:24.621Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/20/3c/3dffe45517808c85e53d546bc568788003486e1f2fb9c95789a5440140e1/hdx_python_database-1.4.2.tar.gz", hash = "sha256:3ab9d02255c754349b9314771ae53f1bfce4c308a6ec82c9106d9dd8de00fee1", size = 119024, upload-time = "2026-12-04T03:42:41.494Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/09/29/d36c296e00b0e912c55c5b2f7a50de175b0ca8bbb780ab094a0facb62bc5/hdx_python_database-1.4.1-py3-none-any.whl", hash = "sha256:404e519ee8a599e07b5db22a7cc770002b099b8a712f13ee27389f74a992deee", size = 12284, upload-time = "2026-10-28T23:28:23.367Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/f8/c890ebc7149059986a2d321ce3640dbc8fcc72710a0075fac4554d02f31d/hdx_python_database-1.4.2-py3-none-any.whl", hash = "sha256:d1dfc6460757e8adba4c05a4d85754aaba22055b7d3c4a18ee4925d1c9d7ccf9", size = 12291, upload-time = "2026-12-04T03:42:40.759Z" },
 ]
 
 [package.optional-dependencies]
