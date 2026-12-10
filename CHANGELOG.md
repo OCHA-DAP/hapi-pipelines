@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.10.77] = 2026-11-26
+
+## Changed
+
+- Update to HDX Python Country 4.3.2 (which has legacy p-code handling)
+
 ## [0.10.76] = 2026-11-26
 
 ## Changed
