@@ -530,7 +530,7 @@ requires-dist = [
     { name = "hapi-schema", specifier = ">=0.9.19" },
     { name = "hdx-python-api", specifier = ">=6.8.0" },
     { name = "hdx-python-country", specifier = ">=4.3.2" },
-    { name = "hdx-python-database", extras = ["postgresql"], specifier = ">=1.4.1" },
+    { name = "hdx-python-database", extras = ["postgresql"], specifier = ">=1.4.2" },
     { name = "hdx-python-pipelineutils", specifier = ">=0.0.8" },
     { name = "hdx-python-utilities", specifier = ">=4.2.7" },
     { name = "sqlalchemy" },
