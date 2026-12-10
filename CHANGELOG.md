@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## Changed
 
 - Update to HDX Python Country 4.3.2 (which has legacy p-code handling)
+- Update to HDX Python Database 1.4.2 (which uses faster core insert)
 
 ## [0.10.76] = 2026-11-26
 
